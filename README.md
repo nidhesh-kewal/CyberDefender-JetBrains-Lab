@@ -1,6 +1,6 @@
 # CyberDefender-JetBrains-Lab
 
-# 🛡️ Incident Investigation Report: [Incident Title]
+# 🛡️ Incident Investigation Report: Network Forensics 
 
 > **Lab:** CyberDefenders: JetBrains &nbsp;|&nbsp; **Type:** Simulated exercise &nbsp;|&nbsp; **Classification:** Confidential (simulated)
 
@@ -14,14 +14,13 @@
 
 ## 1. Summary
 Attacker exploit the vulnerability in webserver and uploaded webshell to get control 
-[3 to 5 simple sentences. What happened? How did the attacker get in? What did they do? What should be done?]
-
 ---
+
 
 ## 2. What the Lab Was About
 
-Performing Network Analysis where a attacker exploited the vulnerability in web server and uploaded web shell
----
+Performing Network Analysis where a attacker exploited the vulnerability in web server and uploaded web shell tempered user credentials
+--
 
 ## 3. Timeline of Events
 
